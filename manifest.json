@@ -1,0 +1,522 @@
+{
+  "packId": "caribbean-core-52",
+  "version": 2,
+  "region": "caribbean",
+  "createdAt": "2026-07-24",
+  "speciesFile": "species.json",
+  "checksum": "sha256-13d46290cfe6d201e7be9b68ac0ead0af3374646f74c6fd4d3aa102171a7d094",
+  "images": [
+    {
+      "file": "images/01_stoplight_parrotfish_terminal.jpg",
+      "author": "Jstuby",
+      "license": "CC0-1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stoplight_Parrotfish_Molasses_Reef_20230714.jpg",
+      "sha256": "4f57e22b46be2fe1c704a1f3def586dcfcbb0d8f773aa525ffc74d2cedac0e69"
+    },
+    {
+      "file": "images/01_stoplight_parrotfish_initial.jpg",
+      "author": "James St. John",
+      "license": "CC-BY-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sparisoma_viride_(stoplight_parrotfish)_(San_Salvador_Island,_Bahamas)_4_(15547022034).jpg",
+      "sha256": "f034c63d5da6d664480455b6649b7cb7e5ffe93923d3df18ba0697c067071830"
+    },
+    {
+      "file": "images/02_queen_parrotfish_terminal.jpg",
+      "author": "desertnaturalist",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scarus_vetula_359916276.jpg",
+      "sha256": "6dd30afa398f252c21cafe505295b2fa17afbbcdb3122a5111fd1178eefdca5a"
+    },
+    {
+      "file": "images/02_queen_parrotfish_initial.jpg",
+      "author": "Paul Asman and Jill Lenoble",
+      "license": "CC-BY-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Queen_parrotfish_Scarus_vetula_(4657716910).jpg",
+      "sha256": "35ef3fb78f6b44a1e9cc8bde480666dd2033e6e91664f5b71631b27f4211baf6"
+    },
+    {
+      "file": "images/03_princess_parrotfish_terminal.jpg",
+      "author": "desertnaturalist",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scarus_taeniopterus_359920055.jpg",
+      "sha256": "4f5ffa99423ded631f08a5ae65daf74911d172af1d9fb8815bc9682191d89c66"
+    },
+    {
+      "file": "images/03_princess_parrotfish_initial.jpg",
+      "author": "Paul Asman and Jill Lenoble",
+      "license": "CC-BY-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Princess_parrotfish_Scarus_taeniopterus_initial_phase_(3472526834).jpg",
+      "sha256": "e54bc445cfa0408f1c4ccf85d5614fe7562c811dfb0ea93129f57be70c74b231"
+    },
+    {
+      "file": "images/04_redband_parrotfish_terminal.jpg",
+      "author": "cello caruso-turiello",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sparisoma_aurofrenatum_364653543.jpg",
+      "sha256": "157952a369e89697f7e11f5576fe198d200daeac0d7867ebc8838b4a5e733a77"
+    },
+    {
+      "file": "images/04_redband_parrotfish_initial.png",
+      "author": "Williams, J. T.; Carpenter, K. E.; Van Tassell, J. L.; Hoetjes, P.; Toller, W.; Etnoyer, P.; Smith, M.",
+      "license": "CC-BY-2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sparisoma_aurofrenatum_-_pone.0010676.g133.png",
+      "sha256": "8397a6c44c987f9d38cf3cd3b54cfa907d54d5b02d21f4b1f9db68e079c400d4"
+    },
+    {
+      "file": "images/05_rainbow_parrotfish.jpg",
+      "author": "Jstuby",
+      "license": "CC0-1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rainbow_parrotfish_1_Looe_Key_2010.jpg",
+      "sha256": "ab9ff20794107f9d47481d12f8c2a7cdaa8ceb00df3cfa51a483a57a15319d79"
+    },
+    {
+      "file": "images/06_bluehead_wrasse_terminal.jpg",
+      "author": "James St. John",
+      "license": "CC-BY-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thalassoma_bifasciatum_(bluehead_wrasse)_(San_Salvador_Island,_Bahamas)_3_(16152119455).jpg",
+      "sha256": "1f11ba1efed781f29dcd94a40d2c164b77b5c2146eb0e1f0a95fa3a5a6441edf"
+    },
+    {
+      "file": "images/06_bluehead_wrasse_initial.jpg",
+      "author": "no rights reserved",
+      "license": "CC0-1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caribbean_Bluehead_Wrasse,_Thalassoma_bifasciatum,_North_Atlantic_Ocean,_BQ_imported_from_iNaturalist_photo_127265406.jpg",
+      "sha256": "61ce8519c47101b98874704235f0c0648779b3b36941cad584c698ce107b3345"
+    },
+    {
+      "file": "images/07_yellowhead_wrasse_terminal.png",
+      "author": "Williams, J. T.; Carpenter, K. E.; Van Tassell, J. L.; Hoetjes, P.; Toller, W.; Etnoyer, P.; Smith, M.",
+      "license": "CC-BY-2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Halichoeres_garnoti_-_pone.0010676.g117.png",
+      "sha256": "546a89c376575066ea30f05d2bf64381d3e55de90ccc96891f644c7178f29975"
+    },
+    {
+      "file": "images/07_yellowhead_wrasse_juvenile.png",
+      "author": "Williams, J. T.; Carpenter, K. E.; Van Tassell, J. L.; Hoetjes, P.; Toller, W.; Etnoyer, P.; Smith, M.",
+      "license": "CC-BY-2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Halichoeres_garnoti_-_pone.0010676.g115.png",
+      "sha256": "42fc2f83456220ba160f5659c485beabbb92e995cc7259c2455d022c10cecf30"
+    },
+    {
+      "file": "images/08_spanish_hogfish.jpg",
+      "author": "Dan Schofield",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bodianus_rufus_312863831.jpg",
+      "sha256": "ccffdeedd6aa98e4762bda8602bd206f8b16b183ebde54bda207a3f5e7ade07b"
+    },
+    {
+      "file": "images/09_hogfish.jpg",
+      "author": "NOAA",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lachnolaimus_maximus,_Puerto_Rico.jpg",
+      "sha256": "64bcbba9d3af23407575b8dfc8f87cb168478646e949a1de63cbdd70db70240a"
+    },
+    {
+      "file": "images/10_creole_wrasse.jpg",
+      "author": "NOAA Photo Library Image ID: reef1584, NOAA's Coral Kingdom Collection Location: Caribbean Sea Photographer: Dr. Dwayne Meadows, NOAA/NMFS/OPR",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clepticus_parrae.jpg",
+      "sha256": "acf91c9b9e8d1862c0525d655e7660d23d24654d376da5c07cd28bc9262c7294"
+    },
+    {
+      "file": "images/11_queen_angelfish_adult.jpg",
+      "author": "Brian Gratwicke",
+      "license": "CC-BY-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Queen_Angelfish,_Holacanthus_ciliaris.jpg",
+      "sha256": "93dc1946be6e6702a31f3045decf923dbf49ce9083018460ae468f332a8eed3e"
+    },
+    {
+      "file": "images/11_queen_angelfish_juvenile.jpg",
+      "author": "Erwin Poliakoff",
+      "license": "CC-BY-SA-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juvenile_Queen_Angelfish.jpg",
+      "sha256": "36f430f7f809aeed4b0e468881e5a31d96450fe280be46321604fdf27125be82"
+    },
+    {
+      "file": "images/12_french_angelfish_adult.jpg",
+      "author": "Dan Schofield",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pomacanthus_paru_345258291.jpg",
+      "sha256": "1bbcc96b7605ab42a3f6386e05daa2721d7f79043271d79e3487e58ab431d5b9"
+    },
+    {
+      "file": "images/12_french_angelfish_juvenile.jpg",
+      "author": "Aquaimages",
+      "license": "CC-BY-3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poisson-ange_francais.jpg",
+      "sha256": "51fbdf9f103199618552e274b318278910f3aa968f82dd25162fbc9feac621ca"
+    },
+    {
+      "file": "images/13_gray_angelfish.jpg",
+      "author": "Zygy",
+      "license": "CC0-1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pomacanthus_arcuatus_109580400.jpg",
+      "sha256": "00aab4a14d94714ba9d6325de1c2bb1f07d58afa2b401b069c8997a43c638b27"
+    },
+    {
+      "file": "images/14_rock_beauty_adult.jpg",
+      "author": "desertnaturalist",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Holacanthus_tricolor_361745808.jpg",
+      "sha256": "e46f0aea9f6d6d11f2d128a5a9728660ec5b0bbb2c403289baae703390dea5fb"
+    },
+    {
+      "file": "images/14_rock_beauty_juvenile.png",
+      "author": "Williams, J. T.; Carpenter, K. E.; Van Tassell, J. L.; Hoetjes, P.; Toller, W.; Etnoyer, P.; Smith, M.",
+      "license": "CC-BY-2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Holacanthus_tricolor_-_pone.0010676.g103.png",
+      "sha256": "a299f81625575a1b5917c89df1f3040bd5e6590bea1920f270521122b2e32788"
+    },
+    {
+      "file": "images/15_foureye_butterflyfish.jpg",
+      "author": "Photographer: Chris Huss Credit: Florida Keys National Marine Sanctuary",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chaetodon_capistratus1.jpg",
+      "sha256": "567c7812aa156c5f4f9402b3aa6de5cd9cf61195fda01ce146535d180d08b12a"
+    },
+    {
+      "file": "images/16_banded_butterflyfish.jpg",
+      "author": "Jay Brasher",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chaetodon_striatus_334059534.jpg",
+      "sha256": "d0406d7c25c19aef83e0223cd1c54acf6a7acd4533bdb2772346a9254612c37d"
+    },
+    {
+      "file": "images/17_spotfin_butterflyfish.jpg",
+      "author": "NOAA",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chaetodon_ocellatus_NOAA.jpg",
+      "sha256": "b8c6dc4e29e172faa7da96457cb8cb0a725dc39db6b493190b2e1bf59b749f81"
+    },
+    {
+      "file": "images/18_blue_tang_adult.jpg",
+      "author": "Unknown",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Tang.jpg",
+      "sha256": "0489ea33b12bd149a14f2c88de5e212af279dc978cdf2f7c72ad4b881a0d02b5"
+    },
+    {
+      "file": "images/18_blue_tang_juvenile.jpg",
+      "author": "Paul Asman and Jill Lenoble",
+      "license": "CC-BY-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_tang_Acanthurus_coeruleus_(4661966356).jpg",
+      "sha256": "42de791824839f9f09e98a189754895cd81a75f2cceb45270d99286cb28e1cbd"
+    },
+    {
+      "file": "images/19_ocean_surgeonfish.jpg",
+      "author": "D Ross Robertson",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acanthurus_tractus_SI2.jpg",
+      "sha256": "7e3752a64e0b5d9a0a16f78d9086fca88de319f47fa40a60039a7a3166737edd"
+    },
+    {
+      "file": "images/20_doctorfish.jpg",
+      "author": "D Ross Robertson",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acanthurus_chirurgus_SI.jpg",
+      "sha256": "a016b907aa892f8e1f64ea91ec9a5194c26a7a881036128fe84daf6d719fba0b"
+    },
+    {
+      "file": "images/21_sergeant_major.jpg",
+      "author": "Tisquesusa",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sergeant_major_-_Abudefduf_saxatilis_-_Bay_of_Pigs_-_Cuba.jpg",
+      "sha256": "54a85d55a9f0592a7fb1ec54a5edbb18792614607a935a5e46baf57f2cb7214f"
+    },
+    {
+      "file": "images/22_blue_chromis.jpg",
+      "author": "Brian Gratwicke",
+      "license": "CC-BY-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chromis_cyanea_Gratwicke.jpg",
+      "sha256": "514855e28d0f60f6443811a5b5f8cd1d4744a8dfe59aeb308a342dc4d22f036e"
+    },
+    {
+      "file": "images/23_bicolor_damselfish.jpg",
+      "author": "Dan Schofield",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stegastes_partitus_452089079.jpg",
+      "sha256": "b78281b1e18677c1bb6534defa1939ed4dc2824b418d24437ee90e012e6a8f88"
+    },
+    {
+      "file": "images/24_threespot_damselfish_adult.jpg",
+      "author": "cello caruso-turiello",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stegastes_planifrons_364318179.jpg",
+      "sha256": "cf38eb144ae151de4169b9fe4a782dff3e83dc57490adda2aa1b648461d1f836"
+    },
+    {
+      "file": "images/24_threespot_damselfish_juvenile.jpg",
+      "author": "Image courtesy of Ron Hill, NOAA Fisheries, SEFSC-Galveston.",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Threespot_damselfish_in_a_pillar_coral.jpg",
+      "sha256": "1e605fba7bf0b0497df9797543dabc2b1ba81e7597728241a9634053d17bcc99"
+    },
+    {
+      "file": "images/25_french_grunt.jpg",
+      "author": "Brian Gratwicke",
+      "license": "CC-BY-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haemulon_flavolineatum_French_grunt.jpg",
+      "sha256": "76a8093a2aeeadaeb860433a7a4ae0fd8a1d4627a429ddfaa76a7a5a65e13886"
+    },
+    {
+      "file": "images/26_white_grunt.jpg",
+      "author": "zygy",
+      "license": "CC0-1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haemulon_plumierii_Florida_Keys.jpg",
+      "sha256": "811dce103edb3b897d595651183f77d5229c1432fafc28cd81eb930e6368910e"
+    },
+    {
+      "file": "images/27_bluestriped_grunt.jpg",
+      "author": "Dan Schofield",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haemulon_sciurus_332942931.jpg",
+      "sha256": "cda8fce8c46f1796f76757482e023fdc0e4030606d6e43fbaa3fb4346d00867b"
+    },
+    {
+      "file": "images/28_porkfish.jpg",
+      "author": "Wilfredor",
+      "license": "CC0-1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anisotremus_virginicus1.jpg",
+      "sha256": "bb43479dcf492f0076bd494898bf3d7c6592aaa59e3f8cf863d7aaf22a9064c7"
+    },
+    {
+      "file": "images/29_yellowtail_snapper.jpg",
+      "author": "Dr. Dwayne Meadows, NOAA",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ocyurus_chrysurus.jpg",
+      "sha256": "c1d8fc0f3cabc8ae674e55ef7c6eec1659201b8691876efb5fadfea431952705"
+    },
+    {
+      "file": "images/30_schoolmaster.jpg",
+      "author": "Chris Spain",
+      "license": "CC0-1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lutjanus_apodus_430898539.jpg",
+      "sha256": "5685fbb26872523794f90691bc1eca9ac94cd3e8f2ddab25e12e0f6e66fd6ba0"
+    },
+    {
+      "file": "images/31_gray_snapper.jpg",
+      "author": "The U.S. Food and Drug Administration",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lutjanus_griseus_(FDA_058).jpg",
+      "sha256": "b9177b17281293aafe2fac3e8112d0fae167ed21075b551d64b216a16077aa27"
+    },
+    {
+      "file": "images/32_nassau_grouper.jpg",
+      "author": "Jstuby",
+      "license": "CC0-1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grouper_1_Molasses_Reef_1999.jpg",
+      "sha256": "22f73dc09d118b55773d093d63c41e74ffe5da017c187d54c5d066a00b3fe3b3"
+    },
+    {
+      "file": "images/33_coney.jpg",
+      "author": "NOAA Photo Library",
+      "license": "CC-BY-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cephalopholis_fulva_-_Sanc1576.jpg",
+      "sha256": "74925209aa763fd72f3758a28281b034cfba914a645e67a5761844ab49b5b938"
+    },
+    {
+      "file": "images/34_red_hind.jpg",
+      "author": "Pauline Walsh Jacobson",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Epinephelus_guttatus_256654568.jpg",
+      "sha256": "7e3903aed327e727917d7c7ef41e281345cf53be629024284a99e468ccc9fe32"
+    },
+    {
+      "file": "images/35_graysby.jpg",
+      "author": "cello caruso-turiello",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cephalopholis_cruentata_364653915.jpg",
+      "sha256": "0fc6aabf366d768161bdc14ad2c8d7f4e703108c4b7e77f55af6c647e057f5c6"
+    },
+    {
+      "file": "images/36_royal_gramma.jpg",
+      "author": "Brian Gratwicke",
+      "license": "CC-BY-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gramma_loreto,_Fairy_Basslet.jpg",
+      "sha256": "5c9230399eb2d74df4c4303dada62a23c7a24a47492e1a0a41cf9d934917fb3b"
+    },
+    {
+      "file": "images/37_squirrelfish.jpg",
+      "author": "Simões, N.; Zarco Perello, S.; Moreno Mendoza, R.",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Holocentrus_adscensionis_in_Madagascar_Reef.jpg",
+      "sha256": "f65e202dff3cdc44a4e6c156c98968a06c28ecb56dbb5618260f915b7b262369"
+    },
+    {
+      "file": "images/38_blackbar_soldierfish.jpg",
+      "author": "Dan Schofield",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Myripristis_jacobus_319310851.jpg",
+      "sha256": "2bb8abc36c7b905b0a3040ac500a2699a9018509a4f028388d59e91d2db18379"
+    },
+    {
+      "file": "images/39_trumpetfish.jpg",
+      "author": "Chris Spain",
+      "license": "CC0-1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aulostomus_maculatus_430513630.jpg",
+      "sha256": "0bd1a82be7d4e0849944621866011199e37a38539943d273ab715e7896729917"
+    },
+    {
+      "file": "images/40_great_barracuda.jpg",
+      "author": "Unknown",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barracuda_laban.jpg",
+      "sha256": "5a5c1138159718a37e7fab71b35d3ffb5881fc1c8dc11a723825480b24d83275"
+    },
+    {
+      "file": "images/41_bar_jack.jpg",
+      "author": "James St. John",
+      "license": "CC-BY-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caranx_ruber_(bar_jack)_(San_Salvador_Island,_Bahamas)_2_(16151330991).jpg",
+      "sha256": "41d1a4be771675a141f4cee58322cdb2d7fe16b5809b8c991c08fcb3bb5224b2"
+    },
+    {
+      "file": "images/42_spotted_trunkfish.jpg",
+      "author": "User:ThC",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spotted_Trunkfish_at_Curacao.jpg",
+      "sha256": "6fb85e88b7a283d41c7fc05dbfa39eaee61452c9846506f59b8facd7e77769aa"
+    },
+    {
+      "file": "images/43_smooth_trunkfish.jpg",
+      "author": "Becky A. Dayhuff, Environmental Educator",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lactophrys_triqueter_1.jpg",
+      "sha256": "4f57aa2ab8c0048a7defae1bee936b096f241cc5497208be9a0c059f48c22087"
+    },
+    {
+      "file": "images/44_queen_triggerfish.jpg",
+      "author": "James St. John",
+      "license": "CC-BY-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Balistes_vetula_(queen_triggerfish)_(San_Salvador_Island,_Bahamas)_4_(16151145845).jpg",
+      "sha256": "d2c5b9da94c3f6067894db440e4ba99ac586239b41be5b40bf1b1157945125b8"
+    },
+    {
+      "file": "images/45_black_durgon.jpg",
+      "author": "Jstuby",
+      "license": "CC0-1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_Durgon_Molasses_Reef_20230714.jpg",
+      "sha256": "82f327b273e0fb75976fcc61ab03df61cb739bc6c458641d0a664b0107418940"
+    },
+    {
+      "file": "images/46_scrawled_filefish.jpg",
+      "author": "Michael Bommerer",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aluterus_scriptus_418370285.jpg",
+      "sha256": "6a4893a6ea2be5a9cc107aee656174d7b7d5aa7cbb0ea3e3b4ac5d11ee31220c"
+    },
+    {
+      "file": "images/47_sharpnose_puffer.jpg",
+      "author": "Courtesy of the Twilight Zone Expedition Team 2007, NOAA-OE",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canthigaster_rostrata.jpg",
+      "sha256": "7bcf09bb26e5ba4e667ee34e5354bd9b8442249585b5593c2c243dcb25a4a4a1"
+    },
+    {
+      "file": "images/48_spotted_goatfish.jpg",
+      "author": "Andra Waagmeester",
+      "license": "CC0-1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pseudupeneus_maculatus_170195155.jpg",
+      "sha256": "d70e8cba9e7bf9e6d93e62435196f5c7c38cb8748b66b5c20a6d5df73bb0ffad"
+    },
+    {
+      "file": "images/49_yellow_goatfish.jpg",
+      "author": "desertnaturalist",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mulloidichthys_martinicus_361551293.jpg",
+      "sha256": "441bf527df0de5c0b4e30ef6074e576a7bdc915e9db3d042841d458896f8f83d"
+    },
+    {
+      "file": "images/50_spotted_drum_adult.jpg",
+      "author": "NOAA Photo Library",
+      "license": "CC-BY-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Equetus_punctatus_-_Sanc2426.jpg",
+      "sha256": "73e31a8f0dbab74c57f0ef1a5796fff46a884211d9e8fb57f3b0550fa72037be"
+    },
+    {
+      "file": "images/50_spotted_drum_juvenile.jpg",
+      "author": "Dan Schofield",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eques_punctatus_juv.jpg",
+      "sha256": "2e67d519c275dc4113eafb2b8cd17a6a5a7a4649fbe69acff4d2fa9389c1c28e"
+    },
+    {
+      "file": "images/51_green_moray.jpg",
+      "author": "LASZLO ILYES from Cleveland, Ohio, USA",
+      "license": "CC-BY-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_Moray_(Gymnothorax_funebris)_-_Sponge_Forest_Reef,_Cura%C3%A7ao_N.A.jpg",
+      "sha256": "76188519460e24073cfbf413cdd943a0af987eb943566eb59e604af6fa5ddc0d"
+    },
+    {
+      "file": "images/52_spotted_moray.jpg",
+      "author": "Photo by D. Kesling. Image credit: OAR/National Undersea Research Program (NURP); University of North Carolina at Wilmington.",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spotted_moray.jpg",
+      "sha256": "b27c84237d2eb49bab8580ff2b602eb927f1ccb0bce0b6778ca0151a18f37078"
+    }
+  ]
+}

@@ -1,0 +1,1154 @@
+[
+  {
+    "commonName": "Stoplight Parrotfish",
+    "scientificName": "Sparisoma viride",
+    "family": "Scaridae",
+    "type": "Parrotfish",
+    "rarity": "common",
+    "group": "Parrotfishes",
+    "groupOrder": 1,
+    "region": "caribbean",
+    "description": "A large, common reef parrotfish that scrapes algae from coral with a beak-like mouth. It changes dramatically between its initial and terminal phases.",
+    "fieldMarks": "Terminal male: Bright green body, a yellow spot near the gill cover, and a yellow crescent at the tail base.\nInitial phase: Mottled red-brown above with a white belly and bright red lower fins.",
+    "sizeCm": 50,
+    "habitat": "Coral reefs and seagrass, 1–25 m.",
+    "images": [
+      {
+        "file": "images/01_stoplight_parrotfish_terminal.jpg",
+        "isPrimary": true,
+        "variant": "terminal"
+      },
+      {
+        "file": "images/01_stoplight_parrotfish_initial.jpg",
+        "isPrimary": false,
+        "variant": "initial"
+      }
+    ]
+  },
+  {
+    "commonName": "Queen Parrotfish",
+    "scientificName": "Scarus vetula",
+    "family": "Scaridae",
+    "type": "Parrotfish",
+    "rarity": "common",
+    "group": "Parrotfishes",
+    "groupOrder": 1,
+    "region": "caribbean",
+    "description": "A handsome parrotfish of coral reefs. Terminal males are blue-green with bold face markings; initial-phase fish are grey with a pale stripe.",
+    "fieldMarks": "Terminal male: Blue-green with pink-orange bands radiating from the mouth and around the eye.\nInitial phase: Dark grey body with a broad whitish stripe along the middle of the side.",
+    "sizeCm": 50,
+    "habitat": "Coral reefs, 3–25 m.",
+    "images": [
+      {
+        "file": "images/02_queen_parrotfish_terminal.jpg",
+        "isPrimary": true,
+        "variant": "terminal"
+      },
+      {
+        "file": "images/02_queen_parrotfish_initial.jpg",
+        "isPrimary": false,
+        "variant": "initial"
+      }
+    ]
+  },
+  {
+    "commonName": "Princess Parrotfish",
+    "scientificName": "Scarus taeniopterus",
+    "family": "Scaridae",
+    "type": "Parrotfish",
+    "rarity": "common",
+    "group": "Parrotfishes",
+    "groupOrder": 1,
+    "region": "caribbean",
+    "description": "A medium-sized parrotfish often grazing in loose groups. Initial-phase fish are cleanly striped; terminal males turn blue-green.",
+    "fieldMarks": "Terminal male: Blue-green with an orange stripe along the dorsal fin and blue-edged tail.\nInitial phase: Three dark and two pale horizontal stripes; yellowish snout.",
+    "sizeCm": 33,
+    "habitat": "Coral reefs and rubble, 1–25 m.",
+    "images": [
+      {
+        "file": "images/03_princess_parrotfish_terminal.jpg",
+        "isPrimary": true,
+        "variant": "terminal"
+      },
+      {
+        "file": "images/03_princess_parrotfish_initial.jpg",
+        "isPrimary": false,
+        "variant": "initial"
+      }
+    ]
+  },
+  {
+    "commonName": "Redband Parrotfish",
+    "scientificName": "Sparisoma aurofrenatum",
+    "family": "Scaridae",
+    "type": "Parrotfish",
+    "rarity": "common",
+    "group": "Parrotfishes",
+    "groupOrder": 1,
+    "region": "caribbean",
+    "description": "A small, variable parrotfish that hovers close to the bottom and can pale or darken quickly.",
+    "fieldMarks": "Terminal male: Greenish with a yellow-orange band from the mouth and a small yellow spot above the pectoral fin.\nInitial phase: Mottled red-brown with a white belly and a small black-and-white spot at the pectoral base.",
+    "sizeCm": 28,
+    "habitat": "Coral reefs and seagrass, 1–20 m.",
+    "images": [
+      {
+        "file": "images/04_redband_parrotfish_terminal.jpg",
+        "isPrimary": true,
+        "variant": "terminal"
+      },
+      {
+        "file": "images/04_redband_parrotfish_initial.png",
+        "isPrimary": false,
+        "variant": "initial"
+      }
+    ]
+  },
+  {
+    "commonName": "Rainbow Parrotfish",
+    "scientificName": "Scarus guacamaia",
+    "family": "Scaridae",
+    "type": "Parrotfish",
+    "rarity": "rare",
+    "group": "Parrotfishes",
+    "groupOrder": 1,
+    "region": "caribbean",
+    "description": "The largest Atlantic parrotfish, a heavy-bodied grazer that shelters in mangroves when young.",
+    "fieldMarks": "Orange-brown head and green rear body and fins; very large and bulky.",
+    "sizeCm": 90,
+    "habitat": "Coral reefs near mangroves, 3–25 m.",
+    "images": [
+      {
+        "file": "images/05_rainbow_parrotfish.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Bluehead Wrasse",
+    "scientificName": "Thalassoma bifasciatum",
+    "family": "Labridae",
+    "type": "Wrasse",
+    "rarity": "common",
+    "group": "Wrasses",
+    "groupOrder": 4,
+    "region": "caribbean",
+    "description": "A small, abundant wrasse that darts over the reef and cleans other fish. It has two very different phases plus a yellow juvenile.",
+    "fieldMarks": "Terminal (bluehead): Blue head, a black-and-white double bar, then a green body.\nInitial / yellow phase: Bright yellow (sometimes with a dark side stripe or lengthwise rows of spots).",
+    "sizeCm": 18,
+    "habitat": "Coral reefs, shallow to 40 m.",
+    "images": [
+      {
+        "file": "images/06_bluehead_wrasse_terminal.jpg",
+        "isPrimary": true,
+        "variant": "terminal"
+      },
+      {
+        "file": "images/06_bluehead_wrasse_initial.jpg",
+        "isPrimary": false,
+        "variant": "initial"
+      }
+    ]
+  },
+  {
+    "commonName": "Yellowhead Wrasse",
+    "scientificName": "Halichoeres garnoti",
+    "family": "Labridae",
+    "type": "Wrasse",
+    "rarity": "common",
+    "group": "Wrasses",
+    "groupOrder": 4,
+    "region": "caribbean",
+    "description": "A slim, quick wrasse of shallow reefs whose color shifts strongly with growth.",
+    "fieldMarks": "Terminal male: Yellow head and forebody meeting a blue-green rear at a dark vertical bar.\nJuvenile / initial: Bright yellow with a neon-blue stripe edged in black along the side.",
+    "sizeCm": 19,
+    "habitat": "Coral reefs and rubble, 2–25 m.",
+    "images": [
+      {
+        "file": "images/07_yellowhead_wrasse_terminal.png",
+        "isPrimary": true,
+        "variant": "terminal"
+      },
+      {
+        "file": "images/07_yellowhead_wrasse_juvenile.png",
+        "isPrimary": false,
+        "variant": "juvenile"
+      }
+    ]
+  },
+  {
+    "commonName": "Spanish Hogfish",
+    "scientificName": "Bodianus rufus",
+    "family": "Labridae",
+    "type": "Wrasse",
+    "rarity": "common",
+    "group": "Wrasses",
+    "groupOrder": 4,
+    "region": "caribbean",
+    "description": "A boldly two-toned wrasse that picks parasites off other fish when young; it works the reef nose-down.",
+    "fieldMarks": "Purple-blue over the head and upper front, sharply meeting a yellow rear and belly.",
+    "sizeCm": 40,
+    "habitat": "Coral reefs, 3–40 m.",
+    "images": [
+      {
+        "file": "images/08_spanish_hogfish.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Hogfish",
+    "scientificName": "Lachnolaimus maximus",
+    "family": "Labridae",
+    "type": "Wrasse",
+    "rarity": "uncommon",
+    "group": "Wrasses",
+    "groupOrder": 4,
+    "region": "caribbean",
+    "description": "A large, deep-bodied wrasse with a pig-like snout it uses to root for shellfish; it flushes pale or blotchy in seconds.",
+    "fieldMarks": "Long snout and steep forehead; first three dorsal spines elongated; often a dark spot at the rear of the dorsal fin.",
+    "sizeCm": 75,
+    "habitat": "Reefs and open sand, 3–30 m.",
+    "images": [
+      {
+        "file": "images/09_hogfish.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Creole Wrasse",
+    "scientificName": "Clepticus parrae",
+    "family": "Labridae",
+    "type": "Wrasse",
+    "rarity": "common",
+    "group": "Wrasses",
+    "groupOrder": 4,
+    "region": "caribbean",
+    "description": "A schooling wrasse that streams up into the water column to pick plankton along reef edges.",
+    "fieldMarks": "Deep violet-blue forebody fading to yellowish rear; forms mid-water schools.",
+    "sizeCm": 30,
+    "habitat": "Reef drop-offs and walls, 5–40 m.",
+    "images": [
+      {
+        "file": "images/10_creole_wrasse.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Queen Angelfish",
+    "scientificName": "Holacanthus ciliaris",
+    "family": "Pomacanthidae",
+    "type": "Angelfish",
+    "rarity": "common",
+    "group": "Angelfishes",
+    "groupOrder": 2,
+    "region": "caribbean",
+    "description": "A brilliant blue-and-yellow angelfish that glides among sea fans and sponges.",
+    "fieldMarks": "Adult: Blue-and-yellow body, bright yellow tail, and a dark blue-ringed \"crown\" spot on the forehead.\nJuvenile: Dark blue body with curved, vertical light-blue bars and a yellow face and tail.",
+    "sizeCm": 45,
+    "habitat": "Coral reefs, 1–70 m.",
+    "images": [
+      {
+        "file": "images/11_queen_angelfish_adult.jpg",
+        "isPrimary": true,
+        "variant": "adult"
+      },
+      {
+        "file": "images/11_queen_angelfish_juvenile.jpg",
+        "isPrimary": false,
+        "variant": "juvenile"
+      }
+    ]
+  },
+  {
+    "commonName": "French Angelfish",
+    "scientificName": "Pomacanthus paru",
+    "family": "Pomacanthidae",
+    "type": "Angelfish",
+    "rarity": "common",
+    "group": "Angelfishes",
+    "groupOrder": 2,
+    "region": "caribbean",
+    "description": "A dark, disc-shaped angelfish with gold-rimmed scales, usually seen in pairs.",
+    "fieldMarks": "Adult: Black body with bright yellow scale edges and a yellow bar across the eye.\nJuvenile: Black with three bright vertical yellow bars; tail rounded with a yellow ring.",
+    "sizeCm": 38,
+    "habitat": "Coral reefs, 3–25 m.",
+    "images": [
+      {
+        "file": "images/12_french_angelfish_adult.jpg",
+        "isPrimary": true,
+        "variant": "adult"
+      },
+      {
+        "file": "images/12_french_angelfish_juvenile.jpg",
+        "isPrimary": false,
+        "variant": "juvenile"
+      }
+    ]
+  },
+  {
+    "commonName": "Gray Angelfish",
+    "scientificName": "Pomacanthus arcuatus",
+    "family": "Pomacanthidae",
+    "type": "Angelfish",
+    "rarity": "common",
+    "group": "Angelfishes",
+    "groupOrder": 2,
+    "region": "caribbean",
+    "description": "A large, plain-gray angelfish, easily confused with the French angelfish but lacking gold scale edges.",
+    "fieldMarks": "Adult: Uniform gray, square-cut tail, pale (not yellow) inner pectoral fins, and a light face.\nJuvenile: Black with vertical yellow bars (like the French) but the tail is square-cut with a clear rear margin.",
+    "sizeCm": 45,
+    "habitat": "Coral reefs, 3–30 m.",
+    "images": [
+      {
+        "file": "images/13_gray_angelfish.jpg",
+        "isPrimary": true,
+        "variant": "adult"
+      }
+    ]
+  },
+  {
+    "commonName": "Rock Beauty",
+    "scientificName": "Holacanthus tricolor",
+    "family": "Pomacanthidae",
+    "type": "Angelfish",
+    "rarity": "common",
+    "group": "Angelfishes",
+    "groupOrder": 2,
+    "region": "caribbean",
+    "description": "A compact angelfish, strongly territorial around sponges.",
+    "fieldMarks": "Adult: Yellow head, chest, and tail with a large black patch over most of the rear body.\nJuvenile: Mostly yellow with a single black, blue-ringed spot on the upper rear body.",
+    "sizeCm": 35,
+    "habitat": "Coral reefs, 3–30 m.",
+    "images": [
+      {
+        "file": "images/14_rock_beauty_adult.jpg",
+        "isPrimary": true,
+        "variant": "adult"
+      },
+      {
+        "file": "images/14_rock_beauty_juvenile.png",
+        "isPrimary": false,
+        "variant": "juvenile"
+      }
+    ]
+  },
+  {
+    "commonName": "Foureye Butterflyfish",
+    "scientificName": "Chaetodon capistratus",
+    "family": "Chaetodontidae",
+    "type": "Butterflyfish",
+    "rarity": "common",
+    "group": "Butterflyfishes",
+    "groupOrder": 6,
+    "region": "caribbean",
+    "description": "A small, pale butterflyfish named for the big false eyespot near its tail, which misdirects predators.",
+    "fieldMarks": "Large white-ringed dark spot near the tail base; a dark bar hides the real eye.",
+    "sizeCm": 15,
+    "habitat": "Coral reefs and seagrass, 2–20 m.",
+    "images": [
+      {
+        "file": "images/15_foureye_butterflyfish.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Banded Butterflyfish",
+    "scientificName": "Chaetodon striatus",
+    "family": "Chaetodontidae",
+    "type": "Butterflyfish",
+    "rarity": "common",
+    "group": "Butterflyfishes",
+    "groupOrder": 6,
+    "region": "caribbean",
+    "description": "A crisp black-and-white butterflyfish that moves in pairs over the reef.",
+    "fieldMarks": "White body crossed by two broad black bars, plus a black bar through the eye.",
+    "sizeCm": 16,
+    "habitat": "Coral reefs, 3–20 m.",
+    "images": [
+      {
+        "file": "images/16_banded_butterflyfish.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Spotfin Butterflyfish",
+    "scientificName": "Chaetodon ocellatus",
+    "family": "Chaetodontidae",
+    "type": "Butterflyfish",
+    "rarity": "common",
+    "group": "Butterflyfishes",
+    "groupOrder": 6,
+    "region": "caribbean",
+    "description": "A mostly white butterflyfish edged in yellow, common on shallow reefs.",
+    "fieldMarks": "White body, yellow fins, a black bar through the eye, and a small black spot at the rear of the dorsal fin.",
+    "sizeCm": 20,
+    "habitat": "Coral reefs, 2–30 m.",
+    "images": [
+      {
+        "file": "images/17_spotfin_butterflyfish.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Blue Tang",
+    "scientificName": "Acanthurus coeruleus",
+    "family": "Acanthuridae",
+    "type": "Surgeonfish",
+    "rarity": "common",
+    "group": "Surgeonfishes & tangs",
+    "groupOrder": 3,
+    "region": "caribbean",
+    "description": "A disc-shaped surgeonfish that drifts over the reef in loose grazing schools. Juveniles are unmistakably bright yellow.",
+    "fieldMarks": "Adult: Deep blue oval body with fine wavy lines and a sharp, pale spine at the tail base.\nJuvenile: Entirely bright yellow, including the eye; body disc-shaped.",
+    "sizeCm": 23,
+    "habitat": "Coral reefs and rocky areas, shallow to 40 m.",
+    "images": [
+      {
+        "file": "images/18_blue_tang_adult.jpg",
+        "isPrimary": true,
+        "variant": "adult"
+      },
+      {
+        "file": "images/18_blue_tang_juvenile.jpg",
+        "isPrimary": false,
+        "variant": "juvenile"
+      }
+    ]
+  },
+  {
+    "commonName": "Ocean Surgeonfish",
+    "scientificName": "Acanthurus tractus",
+    "family": "Acanthuridae",
+    "type": "Surgeonfish",
+    "rarity": "common",
+    "group": "Surgeonfishes & tangs",
+    "groupOrder": 3,
+    "region": "caribbean",
+    "description": "A gray-brown surgeonfish of surgy shallows, often mixing with blue tangs.",
+    "fieldMarks": "Uniform gray-brown with no body bars; scalpel-like spine at the tail base.",
+    "sizeCm": 35,
+    "habitat": "Reefs and rocky shallows, 1–25 m.",
+    "images": [
+      {
+        "file": "images/19_ocean_surgeonfish.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Doctorfish",
+    "scientificName": "Acanthurus chirurgus",
+    "family": "Acanthuridae",
+    "type": "Surgeonfish",
+    "rarity": "common",
+    "group": "Surgeonfishes & tangs",
+    "groupOrder": 3,
+    "region": "caribbean",
+    "description": "A surgeonfish like the ocean surgeonfish but usually showing faint body bars.",
+    "fieldMarks": "Gray body with about ten faint darker vertical bars; spine at the tail base.",
+    "sizeCm": 35,
+    "habitat": "Reefs and rocky shallows, 1–25 m.",
+    "images": [
+      {
+        "file": "images/20_doctorfish.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Sergeant Major",
+    "scientificName": "Abudefduf saxatilis",
+    "family": "Pomacentridae",
+    "type": "Damselfish",
+    "rarity": "common",
+    "group": "Damselfishes",
+    "groupOrder": 5,
+    "region": "caribbean",
+    "description": "An abundant, feisty damselfish of shallow water; males guard purple egg patches.",
+    "fieldMarks": "Five black vertical bars on a yellow-topped, whitish body.",
+    "sizeCm": 18,
+    "habitat": "Reefs, rubble, and pilings, shallow water.",
+    "images": [
+      {
+        "file": "images/21_sergeant_major.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Blue Chromis",
+    "scientificName": "Chromis cyanea",
+    "family": "Pomacentridae",
+    "type": "Damselfish",
+    "rarity": "common",
+    "group": "Damselfishes",
+    "groupOrder": 5,
+    "region": "caribbean",
+    "description": "A small, electric-blue damselfish that hovers above the reef snapping at plankton.",
+    "fieldMarks": "Brilliant blue body with black edges on the tail lobes and dorsal fin.",
+    "sizeCm": 13,
+    "habitat": "Reef faces and drop-offs, 3–40 m.",
+    "images": [
+      {
+        "file": "images/22_blue_chromis.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Bicolor Damselfish",
+    "scientificName": "Stegastes partitus",
+    "family": "Pomacentridae",
+    "type": "Damselfish",
+    "rarity": "common",
+    "group": "Damselfishes",
+    "groupOrder": 5,
+    "region": "caribbean",
+    "description": "A small, pugnacious damselfish that defends a patch of algae-covered reef.",
+    "fieldMarks": "Dark front half meeting a pale/white rear, often with a pale tail; coloration variable.",
+    "sizeCm": 10,
+    "habitat": "Coral reefs, 1–30 m.",
+    "images": [
+      {
+        "file": "images/23_bicolor_damselfish.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Threespot Damselfish",
+    "scientificName": "Stegastes planifrons",
+    "family": "Pomacentridae",
+    "type": "Damselfish",
+    "rarity": "common",
+    "group": "Damselfishes",
+    "groupOrder": 5,
+    "region": "caribbean",
+    "description": "A territorial damselfish that farms algae and charges intruders. Juveniles are bright yellow.",
+    "fieldMarks": "Adult: Drab brown with a dark spot at the upper pectoral base and one on the upper tail base.\nJuvenile: Bright golden-yellow with a blue-ringed black spot on the rear dorsal fin.",
+    "sizeCm": 13,
+    "habitat": "Coral reefs, 1–30 m.",
+    "images": [
+      {
+        "file": "images/24_threespot_damselfish_adult.jpg",
+        "isPrimary": true,
+        "variant": "adult"
+      },
+      {
+        "file": "images/24_threespot_damselfish_juvenile.jpg",
+        "isPrimary": false,
+        "variant": "juvenile"
+      }
+    ]
+  },
+  {
+    "commonName": "French Grunt",
+    "scientificName": "Haemulon flavolineatum",
+    "family": "Haemulidae",
+    "type": "Grunt",
+    "rarity": "common",
+    "group": "Grunts",
+    "groupOrder": 7,
+    "region": "caribbean",
+    "description": "A yellow-striped grunt that gathers in large daytime schools under ledges.",
+    "fieldMarks": "Yellow stripes on a pale body — horizontal above the lateral line, diagonal below it.",
+    "sizeCm": 30,
+    "habitat": "Coral reefs and ledges, 1–25 m.",
+    "images": [
+      {
+        "file": "images/25_french_grunt.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "White Grunt",
+    "scientificName": "Haemulon plumierii",
+    "family": "Haemulidae",
+    "type": "Grunt",
+    "rarity": "common",
+    "group": "Grunts",
+    "groupOrder": 7,
+    "region": "caribbean",
+    "description": "A common, pale grunt with fine blue-and-yellow head lines and a bright red mouth.",
+    "fieldMarks": "Blue and yellow stripes on the head; pale body with a checkered scale pattern.",
+    "sizeCm": 40,
+    "habitat": "Reefs, seagrass, and sand, 3–25 m.",
+    "images": [
+      {
+        "file": "images/26_white_grunt.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Bluestriped Grunt",
+    "scientificName": "Haemulon sciurus",
+    "family": "Haemulidae",
+    "type": "Grunt",
+    "rarity": "common",
+    "group": "Grunts",
+    "groupOrder": 7,
+    "region": "caribbean",
+    "description": "A yellow grunt with continuous blue stripes, often schooling with French grunts.",
+    "fieldMarks": "Yellow body with many horizontal blue stripes; dark rear dorsal and tail.",
+    "sizeCm": 46,
+    "habitat": "Coral reefs and mangroves, 1–20 m.",
+    "images": [
+      {
+        "file": "images/27_bluestriped_grunt.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Porkfish",
+    "scientificName": "Anisotremus virginicus",
+    "family": "Haemulidae",
+    "type": "Grunt",
+    "rarity": "uncommon",
+    "group": "Grunts",
+    "groupOrder": 7,
+    "region": "caribbean",
+    "description": "A high-bodied grunt with a boldly barred face; juveniles clean other fish.",
+    "fieldMarks": "Adult: Two black bars on the head (one through the eye) and yellow-and-silver body stripes.\nJuvenile: Yellow head and two black body stripes with a black spot at the tail base.",
+    "sizeCm": 30,
+    "habitat": "Coral reefs, 2–20 m.",
+    "images": [
+      {
+        "file": "images/28_porkfish.jpg",
+        "isPrimary": true,
+        "variant": "adult"
+      }
+    ]
+  },
+  {
+    "commonName": "Yellowtail Snapper",
+    "scientificName": "Ocyurus chrysurus",
+    "family": "Lutjanidae",
+    "type": "Snapper",
+    "rarity": "common",
+    "group": "Snappers",
+    "groupOrder": 8,
+    "region": "caribbean",
+    "description": "A slender, fast snapper that hovers above the reef rather than lurking below it.",
+    "fieldMarks": "A broad yellow stripe from snout to a deeply forked yellow tail.",
+    "sizeCm": 45,
+    "habitat": "Reefs and open water, 3–40 m.",
+    "images": [
+      {
+        "file": "images/29_yellowtail_snapper.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Schoolmaster",
+    "scientificName": "Lutjanus apodus",
+    "family": "Lutjanidae",
+    "type": "Snapper",
+    "rarity": "common",
+    "group": "Snappers",
+    "groupOrder": 8,
+    "region": "caribbean",
+    "description": "A yellow-finned snapper that hangs in loose schools among coral and mangrove roots.",
+    "fieldMarks": "Olive-gray body with yellow fins and several pale vertical bars; sharp canine teeth.",
+    "sizeCm": 45,
+    "habitat": "Reefs and mangroves, 2–25 m.",
+    "images": [
+      {
+        "file": "images/30_schoolmaster.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Gray Snapper",
+    "scientificName": "Lutjanus griseus",
+    "family": "Lutjanidae",
+    "type": "Snapper",
+    "rarity": "uncommon",
+    "group": "Snappers",
+    "groupOrder": 8,
+    "region": "caribbean",
+    "description": "A wary, adaptable snapper (also called mangrove snapper), reddish when relaxed.",
+    "fieldMarks": "Gray to reddish body; sometimes a dark bar through the eye; pointed snout with canines.",
+    "sizeCm": 40,
+    "habitat": "Mangroves, reefs, and channels, 1–30 m.",
+    "images": [
+      {
+        "file": "images/31_gray_snapper.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Nassau Grouper",
+    "scientificName": "Epinephelus striatus",
+    "family": "Serranidae",
+    "type": "Grouper",
+    "rarity": "rare",
+    "group": "Groupers & basslets",
+    "groupOrder": 12,
+    "region": "caribbean",
+    "description": "A large, iconic reef grouper that can pale, darken, or turn barred at will; now protected.",
+    "fieldMarks": "Several dark body bars, a black saddle on the tail base, and dark lines radiating from the eye.",
+    "sizeCm": 90,
+    "habitat": "Coral reefs, 3–30 m.",
+    "images": [
+      {
+        "file": "images/32_nassau_grouper.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Coney",
+    "scientificName": "Cephalopholis fulva",
+    "family": "Serranidae",
+    "type": "Grouper",
+    "rarity": "uncommon",
+    "group": "Groupers & basslets",
+    "groupOrder": 12,
+    "region": "caribbean",
+    "description": "A small grouper that comes in red-brown, bicolor, and bright-yellow forms, all dotted with tiny blue spots.",
+    "fieldMarks": "Small blue spots over the body; two dark spots on the lower lip and two on the tail base.",
+    "sizeCm": 30,
+    "habitat": "Coral reefs, 3–40 m.",
+    "images": [
+      {
+        "file": "images/33_coney.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Red Hind",
+    "scientificName": "Epinephelus guttatus",
+    "family": "Serranidae",
+    "type": "Grouper",
+    "rarity": "uncommon",
+    "group": "Groupers & basslets",
+    "groupOrder": 12,
+    "region": "caribbean",
+    "description": "A stout, pale grouper densely covered in reddish spots, often resting on the bottom.",
+    "fieldMarks": "Cream body with close-set red-brown spots and darker rear margins on the fins.",
+    "sizeCm": 50,
+    "habitat": "Coral reefs and rocky bottoms, 2–30 m.",
+    "images": [
+      {
+        "file": "images/34_red_hind.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Graysby",
+    "scientificName": "Cephalopholis cruentata",
+    "family": "Serranidae",
+    "type": "Grouper",
+    "rarity": "uncommon",
+    "group": "Groupers & basslets",
+    "groupOrder": 12,
+    "region": "caribbean",
+    "description": "A small, secretive grouper of coral and rubble, pale with fine spotting.",
+    "fieldMarks": "Pale body with orange-brown spots and a row of two to four dark or pale spots at the dorsal-fin base.",
+    "sizeCm": 27,
+    "habitat": "Coral reefs and ledges, 3–40 m.",
+    "images": [
+      {
+        "file": "images/35_graysby.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Royal Gramma",
+    "scientificName": "Gramma loreto",
+    "family": "Grammatidae",
+    "type": "Basslet",
+    "rarity": "uncommon",
+    "group": "Groupers & basslets",
+    "groupOrder": 12,
+    "region": "caribbean",
+    "description": "A tiny, jewel-toned basslet that hovers near ledges, often upside-down against the ceiling.",
+    "fieldMarks": "Front half violet, rear half yellow, with a sharp transition; small dark spot on the front dorsal fin.",
+    "sizeCm": 8,
+    "habitat": "Reef walls, ledges, and caves, 3–40 m.",
+    "images": [
+      {
+        "file": "images/36_royal_gramma.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Squirrelfish",
+    "scientificName": "Holocentrus adscensionis",
+    "family": "Holocentridae",
+    "type": "Squirrelfish",
+    "rarity": "common",
+    "group": "Bottom & ledge dwellers",
+    "groupOrder": 10,
+    "region": "caribbean",
+    "description": "A red, big-eyed, nocturnal fish that shelters under ledges by day.",
+    "fieldMarks": "Reddish body with silvery stripes, very large eyes, and a yellowish spiny dorsal fin.",
+    "sizeCm": 30,
+    "habitat": "Reef ledges and holes, 2–30 m.",
+    "images": [
+      {
+        "file": "images/37_squirrelfish.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Blackbar Soldierfish",
+    "scientificName": "Myripristis jacobus",
+    "family": "Holocentridae",
+    "type": "Squirrelfish",
+    "rarity": "uncommon",
+    "group": "Bottom & ledge dwellers",
+    "groupOrder": 10,
+    "region": "caribbean",
+    "description": "A deep-red, big-eyed fish that hangs in shaded recesses and cave mouths by day.",
+    "fieldMarks": "Bright red body with a dark bar just behind the gill cover; large eyes.",
+    "sizeCm": 20,
+    "habitat": "Caves, ledges, and wrecks, 2–30 m.",
+    "images": [
+      {
+        "file": "images/38_blackbar_soldierfish.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Trumpetfish",
+    "scientificName": "Aulostomus maculatus",
+    "family": "Aulostomidae",
+    "type": "Trumpetfish",
+    "rarity": "common",
+    "group": "Open-water hunters & eels",
+    "groupOrder": 9,
+    "region": "caribbean",
+    "description": "A long, thin ambush predator that hangs vertically among sea rods; color ranges brown to yellow.",
+    "fieldMarks": "Elongated tubular body with a small trumpet-like mouth; often drifts head-down.",
+    "sizeCm": 80,
+    "habitat": "Coral reefs and gorgonians, 2–25 m.",
+    "images": [
+      {
+        "file": "images/39_trumpetfish.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Great Barracuda",
+    "scientificName": "Sphyraena barracuda",
+    "family": "Sphyraenidae",
+    "type": "Barracuda",
+    "rarity": "common",
+    "group": "Open-water hunters & eels",
+    "groupOrder": 9,
+    "region": "caribbean",
+    "description": "A long, silvery predator that hovers almost motionless before striking; usually harmless to divers.",
+    "fieldMarks": "Silver torpedo body, a jutting lower jaw of sharp teeth, and scattered dark blotches on the rear flanks.",
+    "sizeCm": 150,
+    "habitat": "Reefs and open water, surface to 30 m.",
+    "images": [
+      {
+        "file": "images/40_great_barracuda.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Bar Jack",
+    "scientificName": "Caranx ruber",
+    "family": "Carangidae",
+    "type": "Jack",
+    "rarity": "common",
+    "group": "Open-water hunters & eels",
+    "groupOrder": 9,
+    "region": "caribbean",
+    "description": "A fast, silvery jack that patrols the reef edge, often shadowing rays or goatfish.",
+    "fieldMarks": "Silver body with a black stripe running along the back onto the lower tail lobe (can flush electric blue).",
+    "sizeCm": 40,
+    "habitat": "Reefs and open water, surface to 30 m.",
+    "images": [
+      {
+        "file": "images/41_bar_jack.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Spotted Trunkfish",
+    "scientificName": "Lactophrys bicaudalis",
+    "family": "Ostraciidae",
+    "type": "Trunkfish",
+    "rarity": "uncommon",
+    "group": "Triggers, files, boxes & puffers",
+    "groupOrder": 11,
+    "region": "caribbean",
+    "description": "A boxy, armored fish that sculls slowly over the reef in a rigid shell of fused plates.",
+    "fieldMarks": "White to pale body covered in round black spots; rigid triangular box shape.",
+    "sizeCm": 40,
+    "habitat": "Coral reefs, 3–30 m.",
+    "images": [
+      {
+        "file": "images/42_spotted_trunkfish.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Smooth Trunkfish",
+    "scientificName": "Rhinesomus triqueter",
+    "family": "Ostraciidae",
+    "type": "Trunkfish",
+    "rarity": "common",
+    "group": "Triggers, files, boxes & puffers",
+    "groupOrder": 11,
+    "region": "caribbean",
+    "description": "A small, hovering boxfish that blows jets of water into sand to uncover prey.",
+    "fieldMarks": "Dark body with a honeycomb of white spots and a pale \"chain-link\" patch around the pectoral fin.",
+    "sizeCm": 30,
+    "habitat": "Coral reefs, 3–25 m.",
+    "images": [
+      {
+        "file": "images/43_smooth_trunkfish.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Queen Triggerfish",
+    "scientificName": "Balistes vetula",
+    "family": "Balistidae",
+    "type": "Triggerfish",
+    "rarity": "uncommon",
+    "group": "Triggers, files, boxes & puffers",
+    "groupOrder": 11,
+    "region": "caribbean",
+    "description": "A colorful, powerful triggerfish that flips sea urchins to eat them.",
+    "fieldMarks": "Blue-green with two curving blue bands across the face and long trailing filaments on tail and dorsal fin.",
+    "sizeCm": 50,
+    "habitat": "Reefs and sand, 3–30 m.",
+    "images": [
+      {
+        "file": "images/44_queen_triggerfish.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Black Durgon",
+    "scientificName": "Melichthys niger",
+    "family": "Balistidae",
+    "type": "Triggerfish",
+    "rarity": "common",
+    "group": "Triggers, files, boxes & puffers",
+    "groupOrder": 11,
+    "region": "caribbean",
+    "description": "A dark triggerfish that feeds up in the water column along reef edges.",
+    "fieldMarks": "Blue-black body with pale blue lines at the base of the dorsal and anal fins.",
+    "sizeCm": 35,
+    "habitat": "Reef edges and drop-offs, 3–30 m.",
+    "images": [
+      {
+        "file": "images/45_black_durgon.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Scrawled Filefish",
+    "scientificName": "Aluterus scriptus",
+    "family": "Monacanthidae",
+    "type": "Filefish",
+    "rarity": "uncommon",
+    "group": "Triggers, files, boxes & puffers",
+    "groupOrder": 11,
+    "region": "caribbean",
+    "description": "A large, oddly-shaped filefish that drifts head-down among gorgonians.",
+    "fieldMarks": "Olive body scrawled with blue lines and black dots; long broom-like tail.",
+    "sizeCm": 75,
+    "habitat": "Reefs and seagrass, 2–30 m.",
+    "images": [
+      {
+        "file": "images/46_scrawled_filefish.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Sharpnose Puffer",
+    "scientificName": "Canthigaster rostrata",
+    "family": "Tetraodontidae",
+    "type": "Puffer",
+    "rarity": "common",
+    "group": "Triggers, files, boxes & puffers",
+    "groupOrder": 11,
+    "region": "caribbean",
+    "description": "A tiny, tapering puffer that hovers and picks at the reef with a pointed snout.",
+    "fieldMarks": "Tan back and white belly with blue lines around the snout and eyes; blue-edged tail.",
+    "sizeCm": 11,
+    "habitat": "Reefs and seagrass, 2–30 m.",
+    "images": [
+      {
+        "file": "images/47_sharpnose_puffer.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Spotted Goatfish",
+    "scientificName": "Pseudupeneus maculatus",
+    "family": "Mullidae",
+    "type": "Goatfish",
+    "rarity": "common",
+    "group": "Bottom & ledge dwellers",
+    "groupOrder": 10,
+    "region": "caribbean",
+    "description": "A bottom-feeder that probes sand with chin barbels; rests pale with dark body blotches.",
+    "fieldMarks": "Whitish body with three dark blotches along the side; two barbels under the chin.",
+    "sizeCm": 30,
+    "habitat": "Sand and reef margins, 2–30 m.",
+    "images": [
+      {
+        "file": "images/48_spotted_goatfish.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Yellow Goatfish",
+    "scientificName": "Mulloidichthys martinicus",
+    "family": "Mullidae",
+    "type": "Goatfish",
+    "rarity": "common",
+    "group": "Bottom & ledge dwellers",
+    "groupOrder": 10,
+    "region": "caribbean",
+    "description": "A slender goatfish that forms drifting daytime schools, dropping to probe with its barbels.",
+    "fieldMarks": "Whitish body with a yellow midline stripe and a yellow tail; two chin barbels.",
+    "sizeCm": 30,
+    "habitat": "Sand flats and reefs, 2–30 m.",
+    "images": [
+      {
+        "file": "images/49_yellow_goatfish.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Spotted Drum",
+    "scientificName": "Equetus punctatus",
+    "family": "Sciaenidae",
+    "type": "Drum",
+    "rarity": "uncommon",
+    "group": "Bottom & ledge dwellers",
+    "groupOrder": 10,
+    "region": "caribbean",
+    "description": "A shy, striking fish that circles under ledges; its tall front dorsal fin waves like a banner.",
+    "fieldMarks": "Adult: Black-and-white striped body with a tall front dorsal fin; rear body and fins spotted.\nJuvenile: An extremely long, whip-like front dorsal fin; bold black-and-white stripes.",
+    "sizeCm": 27,
+    "habitat": "Ledges and cave mouths, 3–30 m.",
+    "images": [
+      {
+        "file": "images/50_spotted_drum_adult.jpg",
+        "isPrimary": true,
+        "variant": "adult"
+      },
+      {
+        "file": "images/50_spotted_drum_juvenile.jpg",
+        "isPrimary": false,
+        "variant": "juvenile"
+      }
+    ]
+  },
+  {
+    "commonName": "Green Moray",
+    "scientificName": "Gymnothorax funebris",
+    "family": "Muraenidae",
+    "type": "Moray",
+    "rarity": "uncommon",
+    "group": "Open-water hunters & eels",
+    "groupOrder": 9,
+    "region": "caribbean",
+    "description": "A large eel that lurks in crevices with only its head showing; its brown skin looks green under a yellow mucus.",
+    "fieldMarks": "Heavy, uniformly green-brown eel body with a large, constantly gaping mouth.",
+    "sizeCm": 180,
+    "habitat": "Reef crevices and wrecks, 2–30 m.",
+    "images": [
+      {
+        "file": "images/51_green_moray.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  },
+  {
+    "commonName": "Spotted Moray",
+    "scientificName": "Gymnothorax moringa",
+    "family": "Muraenidae",
+    "type": "Moray",
+    "rarity": "uncommon",
+    "group": "Open-water hunters & eels",
+    "groupOrder": 9,
+    "region": "caribbean",
+    "description": "A common, boldly speckled eel that pokes its head from holes by day.",
+    "fieldMarks": "Pale body densely covered with dark brown/black spots and blotches.",
+    "sizeCm": 100,
+    "habitat": "Reef crevices and rubble, 1–30 m.",
+    "images": [
+      {
+        "file": "images/52_spotted_moray.jpg",
+        "isPrimary": true,
+        "variant": null
+      }
+    ]
+  }
+]
